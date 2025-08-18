@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Expense Tracker - Track Your Spending, Control Your Future</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <script type="module"
+        src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsmartexpe1798back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-sm border-b border-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <svg class="w-8 h-8 text-primary mr-2" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                    </svg>
+                    <span class="text-xl font-semibold text-text-primary">Smart Expense Tracker</span>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 bg-gradient-to-br from-primary-50 to-accent-50 opacity-50"></div>
+        <div class="absolute inset-0">
+            <svg class="w-full h-full opacity-10" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="0.5" />
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#grid)" class="text-primary" />
+            </svg>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Animated Headline -->
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-semibold text-text-primary mb-6 animate-fade-in">
+                Track Your Spending,<br />
+                <span class="text-primary animate-slide-up animate-stagger-6">Control Your Future</span>
+            </h1>
+
+            <!-- Value Proposition -->
+            <p
+                class="text-lg sm:text-xl text-text-secondary mb-8 max-w-2xl mx-auto leading-relaxed animate-slide-up animate-stagger-1">
+                Take control of your finances with our offline-capable expense tracker. Visualize your spending
+                patterns,
+                categorize expenses, and make informed financial decisions - all without needing an internet connection.
+            </p>
+
+            <!-- Primary CTA Button -->
+            <div class="mb-16 animate-slide-up animate-stagger-3">
+                <a href="dashboard.html"
+                    class="inline-flex items-center px-8 py-4 bg-primary text-white text-lg font-medium rounded-lg shadow-md hover:bg-primary-700 
+                    hover:shadow-lg transform hover:scale-105 transition-all duration-300 
+                    focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2">
+                    
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                    </svg>
+                    Start Tracking
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <h2 class="text-3xl sm:text-4xl font-semibold text-text-primary mb-4">
+                    Everything You Need to Manage Your Expenses
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Powerful features designed to make expense tracking simple, visual, and insightful.
+                </p>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1: Offline Functionality -->
+                <div class="card text-center group hover:shadow-lg transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-200 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Offline Capability</h3>
+                    <p class="text-text-secondary leading-relaxed">
+                        Track expenses anywhere, anytime. Your data is stored locally in your browser,
+                        ensuring privacy and accessibility without internet connection.
+                    </p>
+                </div>
+
+                <!-- Feature 2: Visual Charts -->
+                <div class="card text-center group hover:shadow-lg transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent-200 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Interactive Charts</h3>
+                    <p class="text-text-secondary leading-relaxed">
+                        Visualize your spending patterns with beautiful pie charts and bar graphs.
+                        See where your money goes and identify trends instantly.
+                    </p>
+                </div>
+
+                <!-- Feature 3: Easy Entry -->
+                <div class="card text-center group hover:shadow-lg transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-warning-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-warning-200 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-warning" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Quick Expense Entry</h3>
+                    <p class="text-text-secondary leading-relaxed">
+                        Add expenses in seconds with our intuitive form. Date picker, category selection,
+                        and amount input make tracking effortless.
+                    </p>
+                </div>
+
+                <!-- Feature 4: Smart Categories -->
+                <div class="card text-center group hover:shadow-lg transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-secondary-200 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-secondary-300 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-secondary-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7a2 2 0 010 2.828l-7 7a2 2 0 01-2.828 0l-7-7A1.994 1.994 0 013 12V7a4 4 0 014-4z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Smart Categories</h3>
+                    <p class="text-text-secondary leading-relaxed">
+                        Organize expenses with color-coded categories. Food, Transport, Shopping,
+                        and custom categories help you understand spending habits.
+                    </p>
+                </div>
+
+                <!-- Feature 5: Search & Filter -->
+                <div class="card text-center group hover:shadow-lg transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-primary-200 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Advanced Search</h3>
+                    <p class="text-text-secondary leading-relaxed">
+                        Find expenses quickly with powerful search and filtering options.
+                        Filter by date range, category, or search by description.
+                    </p>
+                </div>
+
+                <!-- Feature 6: Real-time Insights -->
+                <div class="card text-center group hover:shadow-lg transition-all duration-300">
+                    <div
+                        class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent-200 transition-colors duration-300">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Real-time Insights</h3>
+                    <p class="text-text-secondary leading-relaxed">
+                        Get instant summaries of daily, weekly, and monthly spending.
+                        Track your financial progress with automatic calculations.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="py-20 bg-gradient-to-r from-primary-600 to-primary-700 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-semibold mb-6">
+                Ready to Take Control of Your Finances?
+            </h2>
+            <p class="text-xl text-primary-100 mb-8 max-w-2xl mx-auto">
+                Join thousands of users who have transformed their spending habits with Smart Expense Tracker.
+                Start your journey to financial freedom today.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="expense_tracking_dashboard.html"
+                    class="inline-flex items-center px-8 py-4 bg-white text-primary-600 text-lg font-medium rounded-lg
+                     shadow-md hover:bg-primary-50 hover:shadow-lg transform hover:scale-105 transition-all duration-300
+                     focus:outline-none focus:ring-2 focus:ring-white focus:ring-offset-2 focus:ring-offset-primary-600">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                    </svg>
+                    Start Tracking Now
+                </a>
+                <div class="flex items-center text-primary-100">
+                    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+                    </svg>
+                    <span>No registration required • Works offline</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-border py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <!-- Logo and Description -->
+                <div class="flex items-center mb-6 md:mb-0">
+                    <svg class="w-8 h-8 text-primary mr-2" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                    </svg>
+                    <div>
+                        <span class="text-lg font-semibold text-text-primary">Smart Expense Tracker</span>
+                        <p class="text-sm text-text-secondary">Take control of your financial future</p>
+                    </div>
+                </div>
+
+                <!-- Navigation Links -->
+                <div class="flex items-center space-x-6 ">
+                    <a href="welcomePage.html"
+                        class="text-text-secondary hover:text-primary transition-smooth border rounded-lg p-2 hover:bg-primary-50 ">Home</a>
+                    <a href="dashboard.html"
+                        class="text-text-secondary hover:text-primary transition-smooth border rounded-lg p-2 hover:bg-primary-50">Dashboard</a>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-border mt-8 pt-8 text-center">
+                <p class="text-text-secondary">
+                    © 2025 Smart Expense Tracker. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Smooth Scroll Script -->
+    <script>
+        // Smooth scroll behavior for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll-based animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards for scroll animations
+        document.querySelectorAll('.card').forEach(card => {
+            observer.observe(card);
+        });
+    </script>
+    
+</body>
+
+</html>
